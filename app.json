@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Crimson Memo",
+    "slug": "crimson-memo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kwen1123.crimsonmemo"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
